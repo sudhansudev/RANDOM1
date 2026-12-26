@@ -16,9 +16,9 @@ public class array1d
 
         for(int n[] : arr)
         {
-            for(int m : n)
+            for(int z : n)
             {
-                System.out.print(m + "  ");
+                System.out.print(z + "  ");
             }
             System.out.println();
         }
