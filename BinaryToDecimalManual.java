@@ -22,7 +22,7 @@ public class BinaryToDecimalManual {
 
             for (int j = i - 1; j >= 0; j--) 
             {
-                System.out.println("binary num =" + binary[i]);
+                System.out.println("binary number is =" + binary[i]);
             }
         }  
     }
