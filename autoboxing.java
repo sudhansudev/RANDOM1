@@ -4,6 +4,6 @@ public class autoboxing
     {
         String str = "12";
         int num = Integer.parseInt(str);
-        System.out.println(num * 2);
+        System.out.println(num * 3);
     }
 }
