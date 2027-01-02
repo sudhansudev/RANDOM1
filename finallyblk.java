@@ -24,6 +24,6 @@ public class finallyblk
             System.out.println(c);
             System.out.println("database connected successfully.");
         }
-        System.out.println("main thread ended .");
+        System.out.println("main thread has been ended .");
     }
 }
